@@ -37,6 +37,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib/libc2d30_bltlib.so',
     ): blob_fixup()
         .add_needed('libcompiler_rt.so'),
+    'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
+        .add_line_if_missing('gettid: 1'),
 }  # fmt: skip
 
 
