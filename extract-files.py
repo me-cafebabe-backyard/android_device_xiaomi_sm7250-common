@@ -27,6 +27,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcrypto_shim.so'),
     'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
         .clear_symbol_version('ANativeWindow_setBuffersTransform'),
+    'vendor/lib64/nfc_nci.nqx.default.hw.so': blob_fixup()
+        .add_needed('libbase_shim.so'),
 }  # fmt: skip
 
 
