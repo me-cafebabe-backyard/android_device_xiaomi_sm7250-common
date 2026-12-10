@@ -25,6 +25,18 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/mediadrm/libwvdrmengine.so',
     ): blob_fixup()
         .add_needed('libcrypto_shim.so'),
+    'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
+        .clear_symbol_version('ANativeWindow_setBuffersTransform'),
+    'vendor/lib64/nfc_nci.nqx.default.hw.so': blob_fixup()
+        .add_needed('libbase_shim.so'),
+    (
+        'vendor/lib/egl/libGLESv1_CM_adreno.so',
+        'vendor/lib/egl/libGLESv2_adreno.so',
+        'vendor/lib/hw/vulkan.adreno.so',
+        'vendor/lib/libCB.so',
+        'vendor/lib/libc2d30_bltlib.so',
+    ): blob_fixup()
+        .add_needed('libcompiler_rt.so'),
 }  # fmt: skip
 
 
