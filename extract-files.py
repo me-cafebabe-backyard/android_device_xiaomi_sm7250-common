@@ -25,6 +25,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/mediadrm/libwvdrmengine.so',
     ): blob_fixup()
         .add_needed('libcrypto_shim.so'),
+    'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
+        .clear_symbol_version('ANativeWindow_setBuffersTransform'),
 }  # fmt: skip
 
 
