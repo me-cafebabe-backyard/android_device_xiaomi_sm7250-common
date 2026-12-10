@@ -114,6 +114,9 @@ BOARD_KERNEL_CMDLINE += swiotlb=2048 loop.max_part=7
 
 KERNEL_SUPPORTS_LLVM_TOOLS := true
 TARGET_KERNEL_CLANG_COMPILE := true
+# The 4.19 sources match the LineageOS 23 prebuilt. Warnings added
+# after clang-r563880 (const-init, enum casts) are not fixed here yet.
+TARGET_KERNEL_CLANG_VERSION := r563880c
 TARGET_KERNEL_CONFIG := vendor/lito_defconfig vendor/milito.config vendor/debugfs.config
 TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-gnu-
 TARGET_KERNEL_LLVM_BINUTILS := true
