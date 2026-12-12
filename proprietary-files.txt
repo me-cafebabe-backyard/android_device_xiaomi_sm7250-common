@@ -763,8 +763,13 @@ vendor/etc/wifi/aoa_cldb_falcon.bin
 vendor/etc/wifi/aoa_cldb_swl14.bin
 
 # Temporary - from vangogh V13.0.9.0.SJVCNXM
+vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so|b5b2284c5eed0d5576591c291ec1cafb65144bd8
+vendor/lib/libbtnv.so|6123aefab87026c8b8ff9ba7ddbed389fbd30b7c
+vendor/lib/libconfigdb.so|6c0a1dbf2867eea8ca7b610db3e594e1fecec088
 vendor/lib/libmdmdetect.so|be689f7657d044b45a3921be2d5d8649582c04f4
+vendor/lib/libnetmgr.so|b992ac22252d78d4cd0afabd5a1e7232b2d2c2a2
 vendor/lib/libqmi_legacy.so|90ed581eecb3df217f4febb7079723702a96af58
+vendor/lib/libxml.so|74e55f70c8594ceefac1c8720ca62d3ed131afc1
 vendor/lib64/libqmi_legacy.so|f031e04a2fc5bb18406667145c2eeea31a3a18fc
 vendor/lib64/vendor.nxp.hardware.nfc@1.0.so|1f442f8af82b631491ba2f1ae29b5372b86eb547
 vendor/lib64/vendor.nxp.hardware.nfc@1.1.so|447a4263d674fbfd46b2116a3f860c05eccf83c2
