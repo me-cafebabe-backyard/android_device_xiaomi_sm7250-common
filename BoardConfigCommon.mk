@@ -110,6 +110,7 @@ BOARD_KERNEL_CMDLINE += msm_rtb.filter=0x237
 BOARD_KERNEL_CMDLINE += reboot=panic_warm
 BOARD_KERNEL_CMDLINE += service_locator.enable=1
 BOARD_KERNEL_CMDLINE += swiotlb=2048 loop.max_part=7
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
 
 KERNEL_SUPPORTS_LLVM_TOOLS := true
 TARGET_KERNEL_CLANG_COMPILE := true
