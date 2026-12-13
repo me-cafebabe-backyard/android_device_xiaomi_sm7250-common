@@ -16,7 +16,7 @@
 -->
 <resources>
     <!-- List of SKUs where Secure NFC functionality is supported -->
-    <string-array name="config_skuSupportsSecureNfc">
+    <string-array name="config_skuSupportsSecureNfc" translatable="false">
         <item>monet</item>
         <item>vangogh</item>
         <item>picasso</item>
