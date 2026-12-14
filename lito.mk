@@ -425,6 +425,13 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/pixel/power-libperfmgr \
     hardware/lineage/interfaces/power-libperfmgr
 
+# Power-off alarm
+PRODUCT_PACKAGES += \
+    org.mainline.qcom.poweroffalarm
+
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/mainline/qcom/power-off-alarm
+
 # Public libraries
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
