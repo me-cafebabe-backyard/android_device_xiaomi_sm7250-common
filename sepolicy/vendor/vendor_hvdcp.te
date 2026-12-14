@@ -1,1 +1,5 @@
 allow vendor_hvdcp sysfs:file { getattr read write open };
+
+recovery_only(`
+    domain_trans(init, rootfs, vendor_hvdcp)
+')
